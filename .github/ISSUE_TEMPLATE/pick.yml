@@ -1,0 +1,20 @@
+name: Radar pick
+description: An item from RADAAR Monitoring that matters. It goes into the AI Compliance Radar News feed.
+title: "Headline of the item"
+labels: ["pick"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The original article or official source.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: One or two lines in your own words. This is what readers see.
+    validations:
+      required: true
